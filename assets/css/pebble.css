@@ -484,3 +484,14 @@
     @media (max-width:900px){
       .sl-vis{display:none}
     }
+
+    /* Connect slide: hand-and-phone photo as the background */
+    .slide.t-connect{background:#0a8fd8 url('/assets/images/aklick/hero-clean.jpg') right center/cover no-repeat}
+    .slide.t-connect .sl-vis{display:none}
+    @media (max-width:900px){.slide.t-connect{background-position:left center}}
+
+    /* language switch fade */
+    main,footer{transition:opacity .22s ease}
+    .fr-pending main,.fr-pending footer,.lang-fading main,.lang-fading footer{opacity:0}
+    @keyframes frshow{to{opacity:1}}
+    .fr-pending main,.fr-pending footer{animation:frshow .2s 4s forwards}
