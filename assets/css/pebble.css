@@ -483,7 +483,7 @@
     .sl-vis .device{width:290px}
     @media (max-width:900px){
       .sl-in{display:block;position:relative}
-      .sl-vis{display:flex;position:absolute;top:84px;right:-30px;width:66%;z-index:-1;opacity:.92;transform:rotate(7deg);animation:none!important}
+      .sl-vis{display:flex;position:absolute;top:84px;right:20px;width:62%;z-index:-1;opacity:.95;transform:none;animation:none!important}
       .sl-vis .device{width:100%;max-width:none}
       .sl-vis .phones{display:block}.sl-vis .phones img:first-child{display:none}
       .sl-vis .phones img:nth-child(2){width:100%;margin:0}
