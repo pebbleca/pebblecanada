@@ -495,8 +495,6 @@
       mask-composite:intersect}
     @media (max-width:900px){.slide.t-connect::before{display:none}}
 
-    /* language switch fade */
-    main,footer{transition:opacity .22s ease}
-    .fr-pending main,.fr-pending footer,.lang-fading main,.lang-fading footer{opacity:0}
-    @keyframes frshow{to{opacity:1}}
-    .fr-pending main,.fr-pending footer{animation:frshow .2s 4s forwards}
+    /* language switch: a brief soft blur while the words change, no blank screen */
+    main,footer,.nav .links{transition:filter .28s ease}
+    .fr-pending main,.fr-pending footer,.fr-pending .nav .links,.lang-fading main,.lang-fading footer,.lang-fading .nav .links{filter:blur(7px)}
