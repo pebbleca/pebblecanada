@@ -28,11 +28,11 @@ var PEBBLE_SEARCH_INDEX = [
     ]
   },
   {
-    title: "Predict \u00b7 inanticipation",
+    title: "Predict \u00b7 inAnticipation",
     url: '/predict/',
     description: "Prepare for what comes next.",
     sections: [
-      { heading: "Predict \u00b7 inanticipation", body: "inanticipation predictive conversation intelligence. Next line, sales call, interview, presentation, voice prompt. inanticipation.io" }
+      { heading: "Predict \u00b7 inAnticipation", body: "inAnticipation predictive conversation intelligence. Next line, sales call, interview, presentation, voice prompt. inanticipation.io" }
     ]
   },
   {

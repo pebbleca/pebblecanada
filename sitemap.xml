@@ -1,167 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-
-  <!-- Core Pages -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://pebblecanada.ca/</loc>
-    <lastmod>2026-07-31</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
-
-  <!-- Service Pillars -->
   <url>
-    <loc>https://pebblecanada.ca/technology/</loc>
-    <lastmod>2026-07-31</lastmod>
+    <loc>https://pebblecanada.ca/connect/</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://pebblecanada.ca/assets/images/content/technology.jpg</image:loc>
-      <image:title>Technology, Automation &amp; AI — Pebble Canada</image:title>
-    </image:image>
   </url>
-
   <url>
-    <loc>https://pebblecanada.ca/workforce/</loc>
-    <lastmod>2026-07-31</lastmod>
+    <loc>https://pebblecanada.ca/direct/</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://pebblecanada.ca/assets/images/content/workforce.jpg</image:loc>
-      <image:title>Workforce &amp; Capability Solutions — Pebble Canada</image:title>
-    </image:image>
   </url>
-
   <url>
-    <loc>https://pebblecanada.ca/logistics/</loc>
-    <lastmod>2026-07-31</lastmod>
+    <loc>https://pebblecanada.ca/protect/</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://pebblecanada.ca/assets/images/content/logistics.jpg</image:loc>
-      <image:title>Logistics &amp; Supply Chain — Pebble Canada</image:title>
-    </image:image>
   </url>
-
-  <!-- aKlick -->
   <url>
-    <loc>https://pebblecanada.ca/aklick/</loc>
-    <lastmod>2026-10-31</lastmod>
+    <loc>https://pebblecanada.ca/predict/</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://pebblecanada.ca/assets/images/aklick/hero-clean.jpg</image:loc>
-      <image:title>aKlick — get your buddies together in real life</image:title>
-    </image:image>
   </url>
-
-  <!-- Grow (Digital Growth / Pricing) -->
   <url>
     <loc>https://pebblecanada.ca/grow/</loc>
-    <lastmod>2026-07-31</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.7</priority>
   </url>
-
-  <!-- About & Contact -->
   <url>
     <loc>https://pebblecanada.ca/about/</loc>
-    <lastmod>2026-07-31</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://pebblecanada.ca/assets/images/content/about.jpg</image:loc>
-      <image:title>About Pebble Canada</image:title>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://pebblecanada.ca/contact/</loc>
-    <lastmod>2026-07-31</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-
-  <!-- Expanded Content Pages -->
-  <url>
-    <loc>https://pebblecanada.ca/capabilities/</loc>
-    <lastmod>2026-07-31</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://pebblecanada.ca/sectors/</loc>
-    <lastmod>2026-07-31</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://pebblecanada.ca/newsroom/</loc>
-    <lastmod>2026-07-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- Insights Hub -->
-  <url>
-    <loc>https://pebblecanada.ca/insights/</loc>
-    <lastmod>2026-07-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- Careers -->
   <url>
     <loc>https://pebblecanada.ca/careers/</loc>
-    <lastmod>2026-07-31</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
   </url>
-
-  <!-- Insight Articles -->
   <url>
-    <loc>https://pebblecanada.ca/insights/agentic-ai-enterprise/</loc>
-    <lastmod>2026-07-31</lastmod>
+    <loc>https://pebblecanada.ca/contact/</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
   </url>
-
-  <url>
-    <loc>https://pebblecanada.ca/insights/canada-ai-productivity/</loc>
-    <lastmod>2026-07-31</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://pebblecanada.ca/insights/canada-us-trade-corridor/</loc>
-    <lastmod>2026-07-31</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://pebblecanada.ca/insights/critical-minerals-workforce/</loc>
-    <lastmod>2026-07-31</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://pebblecanada.ca/insights/supply-chain-resilience/</loc>
-    <lastmod>2026-07-31</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://pebblecanada.ca/insights/offshore-workforce-model/</loc>
-    <lastmod>2026-07-31</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
 </urlset>

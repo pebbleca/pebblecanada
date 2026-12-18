@@ -39,7 +39,7 @@
   if(form){
     var routes=[
       {k:/(friend|buddies|plan|weekend|night|dinner|meet|trip|hang|party|together)/i,href:'connect.html',name:'aKlick',kick:'Connect',why:'Make the plan, invite everyone, see who\u2019s in.'},
-      {k:/(interview|sales|call|pitch|present|meeting|negotiat|say|speak|talk)/i,href:'predict.html',name:'inanticipation',kick:'Predict',why:'Your next line, before the moment passes.'},
+      {k:/(interview|sales|call|pitch|present|meeting|negotiat|say|speak|talk)/i,href:'predict.html',name:'inAnticipation',kick:'Predict',why:'Your next line, before the moment passes.'},
       {k:/(bot|fake|troll|spam|thread|comment|misinfo|account|social|youtube|twitter|\bx\b)/i,href:'protect.html',name:'unsocial.ai',kick:'Protect',why:'Score every account and see the networks.'},
       {k:/(buy|shop|canad|made|product|brand|coat|gift|local)/i,href:'direct.html',name:'Made by Canadians',kick:'Direct',why:'Find the Canadian-owned option first.'}
     ];
