@@ -17,6 +17,10 @@
 
       /* ── Navigation (shared) ── */
       'nav-home':              'home',
+      'nav-connect': "connect",
+      'nav-direct': "direct",
+      'nav-protect': "protect",
+      'nav-predict': "predict",
       'nav-technology':        'technology',
       'nav-grow':              'grow',
       'nav-workforce':         'workforce',
@@ -1133,6 +1137,10 @@
 
       /* ── Navigation (shared) ── */
       'nav-home':              'accueil',
+      'nav-connect': "connecter",
+      'nav-direct': "direct",
+      'nav-protect': "prot\u00e9ger",
+      'nav-predict': "pr\u00e9dire",
       'nav-technology':        'technologie',
       'nav-grow':              'croissance',
       'nav-workforce':         "main-d\u2019\u0153uvre",
