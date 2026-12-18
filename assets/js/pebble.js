@@ -101,6 +101,19 @@
     nt.classList.remove('in'); void nt.offsetWidth; nt.classList.add('in'); clearTimeout(ntT); ntT=setTimeout(function(){nt.classList.remove('in');},3000);
   });
 
+  /* contact form (Formspree) */
+  var cf=$('#contactForm');
+  if(cf){ var cb=$('#contactSend'), cs=$('#contactStatus');
+    cf.addEventListener('submit',function(e){ e.preventDefault(); if(cb.classList.contains('busy')) return;
+      cs.className=''; cs.textContent=''; cb.classList.remove('done'); cb.classList.add('busy');
+      fetch(cf.action,{method:'POST',body:new FormData(cf),headers:{'Accept':'application/json'}}).then(function(r){
+        cb.classList.remove('busy');
+        if(r.ok){ cf.reset(); cb.classList.add('done'); cs.textContent='Message sent. We will respond as soon as possible.'; setTimeout(function(){cb.classList.remove('done');},4000); }
+        else { cs.className='bad'; cs.textContent='Unable to send right now. Please try again or email us directly.'; }
+      }).catch(function(){ cb.classList.remove('busy'); cs.className='bad'; cs.textContent='Network error. Please try again or email us directly.'; });
+    });
+  }
+
   /* mobile sheet */
   var body=document.body, bg=$('#burger'), sc=$('#scrim');
   if(bg) bg.addEventListener('click',function(){body.classList.add('sheet-open');});

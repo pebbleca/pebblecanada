@@ -443,3 +443,34 @@
     .t-predict .arr,.p-predict .pill{background:#6a4cff;color:#fff}
     .p-predict .pill:hover{box-shadow:0 10px 30px -10px rgba(106,76,255,.7)}
     .t-canada .arr svg,.t-protect .arr svg,.t-predict .arr svg{color:#fff}
+
+    /* contact page */
+    .chero{padding:70px 0 110px}
+    .cgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;margin-top:44px;align-items:start}
+    .cinfo{display:grid;gap:14px}
+    .ccard{background:var(--s1);border-radius:16px;padding:24px}
+    .clab{font-size:13px;color:var(--t3)}
+    .ccard p{margin:6px 0 0;font-size:18px;font-weight:500;line-height:1.4}
+    .ccard a:hover{text-decoration:underline;text-underline-offset:3px}
+    .cform{border:1px solid var(--line);border-radius:20px;padding:30px;box-shadow:0 6px 24px -14px rgba(0,0,0,.18)}
+    .cform h2{font-size:22px;font-weight:550;letter-spacing:-.4px;margin:0 0 20px}
+    .frow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .fld{display:block;margin-bottom:14px}
+    .fld span{display:block;font-size:13.5px;color:var(--t2);margin:0 0 6px 4px}
+    .fld input,.fld textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;outline:none;transition:border-color .25s,box-shadow .35s var(--smooth)}
+    .fld textarea{resize:vertical;min-height:140px}
+    .fld input:focus,.fld textarea:focus{border-color:#8228CF;box-shadow:0 0 0 4px rgba(130,40,207,.1)}
+    .fsend{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:6px}
+    #contactStatus{margin:0;font-size:14.5px;color:var(--t2)}
+    #contactStatus.bad{color:#c0392b}
+    .morph{height:52px;min-width:150px;border:0;border-radius:999px;background:#8228CF;color:#fff;font-weight:650;font-size:16px;cursor:pointer;display:inline-grid;place-items:center;overflow:hidden;transition:min-width .5s var(--spring),background-color .3s,transform .35s var(--spring)}
+    .morph:hover{transform:translateY(-1px)}.morph:active{transform:scale(.96)}
+    .morph > *{grid-area:1/1;transition:opacity .25s,transform .4s var(--spring)}
+    .morph .b{opacity:0;transform:translateY(12px)}.morph .c{opacity:0;transform:scale(.4);display:inline-flex;align-items:center;gap:8px}
+    .morph.busy{min-width:110px}.morph.busy .a{opacity:0;transform:translateY(-12px)}.morph.busy .b{opacity:1;transform:none}
+    .morph.done{min-width:130px;background:var(--ink)}.morph.done .a,.morph.done .b{opacity:0}.morph.done .c{opacity:1;transform:none}
+    .dots{display:inline-flex;gap:6px}.dots i{width:7px;height:7px;border-radius:50%;background:currentColor;animation:breathe 1s infinite}
+    .dots i:nth-child(2){animation-delay:.16s}.dots i:nth-child(3){animation-delay:.32s}
+    .morph .c svg{width:18px;height:18px}.morph .c path{stroke-dasharray:24;stroke-dashoffset:24}
+    .morph.done .c path{animation:draw .45s .1s var(--smooth) forwards}
+    @media (max-width:900px){.cgrid{grid-template-columns:1fr}.frow{grid-template-columns:1fr}}
