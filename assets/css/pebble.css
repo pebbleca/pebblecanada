@@ -484,10 +484,16 @@
       .sl-vis{display:none}
     }
 
-    /* Connect slide: hand-and-phone photo as the background */
-    .slide.t-connect{background:#0a8fd8 url('/assets/images/aklick/hero-clean.jpg') right center/cover no-repeat}
+    /* Connect slide: hand-and-phone photo, kept clear of the menu and the progress bar */
+    .slide.t-connect{background:linear-gradient(180deg,#0496d8 0%,#0a9fd9 16%,#1abadc 30%,#32e1e2 52%,#bfe9d2 78%,#f9ebc5 90%,#fdc270 100%)}
     .slide.t-connect .sl-vis{display:none}
-    @media (max-width:900px){.slide.t-connect{background-position:left center}}
+    .slide.t-connect::before{content:"";position:absolute;right:0;top:13%;height:74%;aspect-ratio:3/2;z-index:-1;
+      background:url('/assets/images/aklick/hero-clean.jpg') center/cover no-repeat;
+      -webkit-mask-image:linear-gradient(to right,transparent 30%,#000 50%),linear-gradient(to bottom,transparent 0,#000 9%,#000 84%,transparent 100%);
+      -webkit-mask-composite:source-in;
+      mask-image:linear-gradient(to right,transparent 30%,#000 50%),linear-gradient(to bottom,transparent 0,#000 9%,#000 84%,transparent 100%);
+      mask-composite:intersect}
+    @media (max-width:900px){.slide.t-connect::before{display:none}}
 
     /* language switch fade */
     main,footer{transition:opacity .22s ease}
