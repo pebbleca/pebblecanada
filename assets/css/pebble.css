@@ -693,3 +693,9 @@
     .storyband img{aspect-ratio:1/1}
     .storyband p{margin-bottom:22px}
     @media (max-width:900px){.storyband{grid-template-columns:1fr}.storyband img{max-width:200px}}
+
+    /* desktop menu: centred on the screen, whatever sits left and right of it */
+    @media (min-width:901px){
+      .nav-in{position:relative}
+      .nav .links{position:absolute;left:50%;transform:translateX(-50%)}
+    }
