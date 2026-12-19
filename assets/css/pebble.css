@@ -683,6 +683,8 @@
     /* four product tiles: names start on the same line */
     @media (min-width:1101px){
       .tiles.four .tile h3{white-space:nowrap}
-      .tiles.four .tile-bot p{min-height:6em}
+      .tiles.four .tile-bot > div{min-height:200px}
       .tiles.four .tile-bot{align-items:flex-end}
     }
+    /* product tile labels: regular site font, not the mono one */
+    .tile .tag{font:600 13.5px/1 var(--font);letter-spacing:0;text-transform:none;padding:8px 13px}
