@@ -537,3 +537,15 @@
     .sl-prev::before{left:0}.sl-next::after{right:0}
     .sl-prev:hover{padding-left:90px}.sl-next:hover{padding-right:90px}
     .sl-prev:hover::before,.sl-next:hover::after{width:75px}
+
+    /* phones: Prev / Next sit just above the progress bar; the slide colour runs on below the fold so no white shows behind the browser toolbar */
+    @media (max-width:900px){
+      .slider{height:calc(100vh + 84px);height:calc(100dvh + 84px);min-height:640px}
+      .sl-foot{bottom:calc(28px + 84px)}
+      .sl-nav{display:block;top:auto;bottom:calc(28px + 84px + 62px);transform:none}
+      .sl-prev{padding-left:3.8em}.sl-next{padding-right:3.8em}
+      .sl-prev::before,.sl-next::after{width:2.6em}
+      .sl-prev:hover{padding-left:3.8em}.sl-next:hover{padding-right:3.8em}
+      .sl-prev:hover::before,.sl-next:hover::after{width:2.6em}
+      .sl-in{padding-bottom:calc(84px + 170px)}
+    }
