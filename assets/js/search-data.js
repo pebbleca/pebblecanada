@@ -12,19 +12,19 @@ var PEBBLE_SEARCH_INDEX = [
     ]
   },
   {
-    title: "Direct \u00b7 Made by Canadians",
-    url: '/direct/',
+    title: "Discover \u00b7 Made by Canadians",
+    url: '/discover/',
     description: "Canadian-owned brands in one searchable place.",
     sections: [
-      { heading: "Direct \u00b7 Made by Canadians", body: "Made by Canadians product discovery. Canadian-owned businesses, no ads, no affiliate links, no commission, free listing, barcode scanner app. madebycanadians.ca" }
+      { heading: "Discover \u00b7 Made by Canadians", body: "Made by Canadians product discovery. Canadian-owned businesses, no ads, no affiliate links, no commission, free listing, barcode scanner app. madebycanadians.ca" }
     ]
   },
   {
-    title: "Protect \u00b7 unsocial.ai",
-    url: '/protect/',
+    title: "Preserve \u00b7 unsocial.ai",
+    url: '/preserve/',
     description: "Find the bots in the conversation.",
     sections: [
-      { heading: "Protect \u00b7 unsocial.ai", body: "unsocial.ai bot likelihood score, coordinated networks, copy-paste rings, YouTube, X, public data, behaviour not opinions." }
+      { heading: "Preserve \u00b7 unsocial.ai", body: "unsocial.ai bot likelihood score, coordinated networks, copy-paste rings, YouTube, X, public data, behaviour not opinions." }
     ]
   },
   {

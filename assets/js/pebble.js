@@ -40,8 +40,8 @@
     var routes=[
       {k:/(friend|buddies|plan|weekend|night|dinner|meet|trip|hang|party|together)/i,href:'connect.html',name:'aKlick',kick:'Connect',why:'Make the plan, invite everyone, see who\u2019s in.'},
       {k:/(interview|sales|call|pitch|present|meeting|negotiat|say|speak|talk)/i,href:'predict.html',name:'inAnticipation',kick:'Predict',why:'Your next line, before the moment passes.'},
-      {k:/(bot|fake|troll|spam|thread|comment|misinfo|account|social|youtube|twitter|\bx\b)/i,href:'protect.html',name:'unsocial.ai',kick:'Protect',why:'Score every account and see the networks.'},
-      {k:/(buy|shop|canad|made|product|brand|coat|gift|local)/i,href:'direct.html',name:'Made by Canadians',kick:'Direct',why:'Find the Canadian-owned option first.'}
+      {k:/(bot|fake|troll|spam|thread|comment|misinfo|account|social|youtube|twitter|\bx\b)/i,href:'protect.html',name:'unsocial.ai',kick:'Preserve',why:'Score every account and see the networks.'},
+      {k:/(buy|shop|canad|made|product|brand|coat|gift|local)/i,href:'direct.html',name:'Made by Canadians',kick:'Discover',why:'Find the Canadian-owned option first.'}
     ];
     var q=$('#q'), ans=$('#answer'), chips=$$('.chip');
     var ARR='<span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span>';

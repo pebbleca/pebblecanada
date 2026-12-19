@@ -18,8 +18,8 @@
       /* ── Navigation (shared) ── */
       'nav-home':              'home',
       'nav-connect': "connect",
-      'nav-direct': "direct",
-      'nav-protect': "protect",
+      'nav-direct': "discover",
+      'nav-protect': "preserve",
       'nav-predict': "predict",
       'nav-technology':        'technology',
       'nav-grow':              'grow',
@@ -1138,8 +1138,8 @@
       /* ── Navigation (shared) ── */
       'nav-home':              'accueil',
       'nav-connect': "connecter",
-      'nav-direct': "direct",
-      'nav-protect': "prot\u00e9ger",
+      'nav-direct': "d\u00e9couvrir",
+      'nav-protect': "pr\u00e9server",
       'nav-predict': "pr\u00e9dire",
       'nav-technology':        'technologie',
       'nav-grow':              'croissance',
