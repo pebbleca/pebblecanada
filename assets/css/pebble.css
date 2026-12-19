@@ -648,3 +648,5 @@
     html:not([data-lang="fr"]) span.fr{display:none!important}
     html[data-lang="fr"] span.en{display:none!important}
     .sl-bar span span{display:inline}
+    /* product cards: no logo in the top right */
+    .tile .tile-top > img,.tile .tile-top > .wm-ia,.tile .tile-top > .wm-us,.tile .tile-top > .tlogo{display:none!important}
