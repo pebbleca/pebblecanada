@@ -20,11 +20,11 @@ var PEBBLE_SEARCH_INDEX = [
     ]
   },
   {
-    title: "Preserve \u00b7 unsocial.ai",
+    title: "Preserve \u00b7 unSocial",
     url: '/preserve/',
     description: "Find the bots in the conversation.",
     sections: [
-      { heading: "Preserve \u00b7 unsocial.ai", body: "unsocial.ai bot likelihood score, coordinated networks, copy-paste rings, YouTube, X, public data, behaviour not opinions." }
+      { heading: "Preserve \u00b7 unSocial", body: "unSocial unsocial.ai bot likelihood score, coordinated networks, copy-paste rings, YouTube, X, public data, behaviour not opinions." }
     ]
   },
   {
