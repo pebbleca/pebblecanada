@@ -586,3 +586,6 @@
       .slide.t-protect::after{background:linear-gradient(180deg,#5c1d07 0%,#5c1d07 1%,rgba(92,29,7,0) 34%,rgba(21,8,5,0) 58%,#150805 86%,#150805 100%)}
       .slide.t-predict::after{background:linear-gradient(180deg,#362778 0%,#362778 1%,rgba(54,39,120,0) 34%,rgba(14,11,32,0) 58%,#0e0b20 86%,#0e0b20 100%)}
     }
+    @media (max-width:900px){
+      .slide.t-canada::after{background:linear-gradient(180deg,#b93a26 0%,#b93a26 1%,rgba(185,58,38,0) 34%,rgba(163,8,80,0) 58%,#a30850 86%,#a30850 100%)}
+    }
