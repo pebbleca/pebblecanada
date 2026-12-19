@@ -549,3 +549,26 @@
       .sl-prev:hover::before,.sl-next:hover::after{width:2.6em}
       .sl-in{padding-bottom:calc(84px + 170px)}
     }
+
+    /* phone menu from the previous site: staggered bars that turn into an X, and a dark full-screen menu that drops from the top */
+    .burger{width:44px;height:44px;border:0;border-radius:0;background:none;color:inherit}
+    .hamburger-box{position:relative;display:inline-block;width:30px;height:20px}
+    .hamburger-inner,.hamburger-inner::before,.hamburger-inner::after{position:absolute;display:block;width:30px;height:3px;background:currentColor;transition:all .3s ease .5s}
+    .hamburger-inner{top:0;left:0}
+    .hamburger-inner::before{content:"";top:8px;left:-8px}
+    .hamburger-inner::after{content:"";top:16px;left:0;width:26px}
+    body.sheet-open .hamburger-inner,body.sheet-open .hamburger-inner::after{transition-delay:.1s}
+    body.sheet-open .hamburger-inner{transform:translate3d(0,8px,0) rotate(45deg)}
+    body.sheet-open .hamburger-inner::before{opacity:0;transition:opacity .3s ease 0s}
+    body.sheet-open .hamburger-inner::after{width:30px;transform:translate3d(0,-16px,0) rotate(-90deg)}
+    .scrim{display:none!important}
+    .sheet{left:0;right:0;top:0;bottom:auto;height:0;border-radius:0;padding:0;background:#151515;transform:none;z-index:39;overflow:hidden;display:flex;flex-direction:column;justify-content:center;align-items:center;transition:height .8s cubic-bezier(.3,1,.3,1) .1s}
+    body.sheet-open .sheet{height:100vh;height:100dvh;transform:none;transition:height 1s ease}
+    .sheet .grab,.sheet a small,.sheet .lang{display:none!important}
+    .sheet a{display:block;border:0;padding:.62em .25em;text-align:center;text-transform:uppercase;font-weight:700;font-size:26px;letter-spacing:.02em;line-height:1;opacity:0;transition:opacity .3s ease,color .3s ease}
+    body.sheet-open .sheet a{opacity:1;transition:opacity 2s cubic-bezier(.16,1.08,.38,.98) .3s,color .3s ease}
+    .sheet a:hover,.sheet a:active{color:#b06bf0}
+    .nav .brand{transition:opacity .3s ease}
+    body.sheet-open{overflow:hidden}
+    body.sheet-open .nav{background:transparent!important;box-shadow:none!important;color:#fff!important;backdrop-filter:none;-webkit-backdrop-filter:none}
+    body.sheet-open .nav .brand{opacity:0;pointer-events:none}

@@ -116,9 +116,11 @@
 
   /* mobile sheet */
   var body=document.body, bg=$('#burger'), sc=$('#scrim');
-  if(bg) bg.addEventListener('click',function(){body.classList.add('sheet-open');});
-  if(sc) sc.addEventListener('click',function(){body.classList.remove('sheet-open');});
-  $$('#sheet a').forEach(function(a){a.addEventListener('click',function(){body.classList.remove('sheet-open');});});
+  function setMenu(o){body.classList.toggle('sheet-open',o); if(bg){bg.setAttribute('aria-expanded',o?'true':'false'); bg.setAttribute('aria-label',o?'Close menu':'Open menu');}}
+  if(bg) bg.addEventListener('click',function(){setMenu(!body.classList.contains('sheet-open'));});
+  addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false);});
+  if(sc) sc.addEventListener('click',function(){setMenu(false);});
+  $$('#sheet a').forEach(function(a){a.addEventListener('click',function(){setMenu(false);});});
 
   /* French via Google Translate: switch in place, fade while the text changes */
   var root=document.documentElement;
