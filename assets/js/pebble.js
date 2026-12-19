@@ -69,9 +69,27 @@
       slides.forEach(function(s,j){s.classList.toggle('on',j===cur);});
       bars.forEach(function(b,j){b.classList.remove('on'); if(j===cur){void b.offsetWidth; b.classList.add('on');}});
       now.textContent=('0'+(cur+1)).slice(-2);
+      if(typeof paintEdges==='function') paintEdges();
       if(slides[cur].querySelector('#nextline')) predict();
       clearTimeout(timer); if(!paused && !reduce) timer=setTimeout(function(){show(cur+1);},DUR);
     };
+    /* phone browser bars: carry the slide colour to the very top and bottom edge */
+    var EDGE={'t-connect':['#026b9d','#a4997f'],'t-canada':['#b93a26','#a30850'],'t-protect':['#5c1d07','#150805'],'t-predict':['#362778','#0e0b20']};
+    var edgeT=document.createElement('div'), edgeB=document.createElement('div'), tc=document.querySelector('meta[name="theme-color"]');
+    edgeT.className='edge edge-t'; edgeB.className='edge edge-b'; edgeT.setAttribute('aria-hidden','true'); edgeB.setAttribute('aria-hidden','true');
+    document.body.appendChild(edgeT); document.body.appendChild(edgeB);
+    if(!tc){tc=document.createElement('meta'); tc.name='theme-color'; document.head.appendChild(tc);}
+    var paintEdges=function(){
+      var c=['#ffffff','#ffffff'], k, open=document.body.classList.contains('sheet-open'), top=scrollY<120, atTop=scrollY<8;
+      for(k in EDGE){ if(slides[cur].classList.contains(k)) c=EDGE[k]; }
+      if(open) c=['#151515','#151515'];
+      edgeT.style.backgroundColor=c[0]; edgeB.style.backgroundColor=c[1];
+      edgeT.style.display=(open||top)?'':'none'; edgeB.style.display=(open||atTop)?'':'none';
+      tc.setAttribute('content',(open||top)?c[0]:'#ffffff');
+    };
+    addEventListener('scroll',paintEdges,{passive:true});
+    new MutationObserver(paintEdges).observe(document.body,{attributes:true,attributeFilter:['class']});
+    paintEdges();
     $('#slPrev').addEventListener('click',function(){show(cur-1);});
     $('#slNext').addEventListener('click',function(){show(cur+1);});
     bars.forEach(function(b,i){b.addEventListener('click',function(){show(i);});});
