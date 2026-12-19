@@ -589,3 +589,6 @@
     @media (max-width:900px){
       .slide.t-canada::after{background:linear-gradient(180deg,#b93a26 0%,#b93a26 1%,rgba(185,58,38,0) 34%,rgba(163,8,80,0) 58%,#a30850 86%,#a30850 100%)}
     }
+    @media (max-width:900px){
+      .slide.t-connect::after{background:linear-gradient(180deg,#026b9d 0%,#026b9d 1%,rgba(2,107,157,0) 34%,rgba(164,153,127,0) 58%,#a4997f 86%,#a4997f 100%)}
+    }
