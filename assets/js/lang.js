@@ -378,7 +378,7 @@
 
       /* ── Contact ── */
       'contact-page-header': "Let\u2019s work together",
-      'contact-page-desc':   'Reach out to explore partnerships across our four pillars.',
+      'contact-page-desc':   'Partnerships, sponsorships, press or a role on the team. Tell us what you have in mind.',
       'contact-office-h6':   'the office',
       'contact-tel-h6':      'telephone',
       'contact-email-h6':    'email',

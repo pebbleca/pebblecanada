@@ -52,7 +52,7 @@ var PEBBLE_SEARCH_INDEX = [
   {
     title: 'Contact',
     url: '/contact/',
-    description: 'Reach out to explore partnerships across our four pillars.',
+    description: 'Partnerships, sponsorships, press or a role on the team. Tell us what you have in mind.',
     sections: [
       { heading: "Let's Work Together", body: 'Get in touch. Partnerships across technology, logistics, and workforce. Office, telephone, email.' }
     ]
