@@ -527,3 +527,13 @@
     /* anchor jumps land below the sticky menu */
     #about{scroll-margin-top:112px}
     #contact,#video,#pillars{scroll-margin-top:92px}
+
+    /* Prev / Next: same hover as the previous site (the line grows and the word slides inward) */
+    .sl-nav{display:block;gap:0;height:24px;line-height:2em;padding:0;opacity:1;transform:translateY(-50%)}
+    .sl-nav:hover{gap:0}
+    .sl-prev{left:0;padding-left:6em;transition:padding-left .3s ease}
+    .sl-next{right:0;padding-right:6em;transition:padding-right .3s ease}
+    .sl-prev::before,.sl-next::after{content:"";position:absolute;top:calc(50% - 1px);width:4em;height:1px;background:#fff;transition:width .3s ease}
+    .sl-prev::before{left:0}.sl-next::after{right:0}
+    .sl-prev:hover{padding-left:90px}.sl-next:hover{padding-right:90px}
+    .sl-prev:hover::before,.sl-next:hover::after{width:75px}
