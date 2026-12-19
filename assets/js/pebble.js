@@ -124,7 +124,7 @@
   var root=document.documentElement;
   function getLang(){try{if(localStorage.getItem('pc-lang')==='fr')return 'fr';}catch(e){} return 'en';}
   function clearGT(){var h=location.hostname,ex='googtrans=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/';document.cookie=ex;document.cookie=ex+';domain='+h;document.cookie=ex+';domain=.'+h;document.cookie=ex+';domain=.'+h.replace(/^www\./,'');}
-  function mark(l){root.lang=l;$$('[data-lang]').forEach(function(b){b.classList.toggle('on',b.dataset.lang===l);});}
+  function mark(l){root.lang=l;root.setAttribute('data-lang',l);$$('[data-lang]').forEach(function(b){b.classList.toggle('on',b.dataset.lang===l);});}
   function isFr(){return /translated-(ltr|rtl)/.test(root.className);}
   function reveal(){root.classList.remove('fr-pending');root.classList.remove('lang-fading');}
   function waitFor(test,done,max){var n=0,iv=setInterval(function(){if(test()||++n>max){clearInterval(iv);done();}},100);}
