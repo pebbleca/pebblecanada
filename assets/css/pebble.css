@@ -680,3 +680,9 @@
       .storyband{grid-template-columns:1fr;padding:22px;gap:22px}.storyband img{max-width:170px}
       .cta-band.cta-two{grid-template-columns:1fr;padding:18px}.cta-band.cta-two > div{padding:22px}
     }
+    /* four product tiles: names start on the same line */
+    @media (min-width:1101px){
+      .tiles.four .tile h3{white-space:nowrap}
+      .tiles.four .tile-bot p{min-height:6em}
+      .tiles.four .tile-bot{align-items:flex-end}
+    }
