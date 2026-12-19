@@ -10,6 +10,9 @@
   }
   addEventListener('scroll',navState,{passive:true}); navState();
 
+  /* every arrow button gets the same leave-and-return hover: it needs two arrows inside */
+  $$('.arr').forEach(function(el){var g=el.querySelectorAll('svg'); if(g.length===1) el.appendChild(g[0].cloneNode(true));});
+
   /* reveal on scroll */
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
   $$('.rv').forEach(function(el,i){el.style.transitionDelay=(i%4)*60+'ms';io.observe(el);});
