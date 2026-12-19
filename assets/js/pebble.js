@@ -83,7 +83,12 @@
       var c=['#ffffff','#ffffff'], k, open=document.body.classList.contains('sheet-open'), top=scrollY<120, atTop=scrollY<8;
       for(k in EDGE){ if(slides[cur].classList.contains(k)) c=EDGE[k]; }
       if(open) c=['#151515','#151515'];
-      edgeT.style.backgroundColor=c[0]; edgeB.style.backgroundColor=c[1];
+      if(edgeT.getAttribute('data-c')!==c[0]+c[1]){
+        /* Safari only samples a bar colour when the element appears, so swap in fresh strips */
+        var nt=edgeT.cloneNode(false), nb=edgeB.cloneNode(false);
+        nt.style.backgroundColor=c[0]; nb.style.backgroundColor=c[1]; nt.setAttribute('data-c',c[0]+c[1]);
+        edgeT.parentNode.replaceChild(nt,edgeT); edgeB.parentNode.replaceChild(nb,edgeB); edgeT=nt; edgeB=nb;
+      }
       edgeT.style.display=(open||top)?'':'none'; edgeB.style.display=(open||atTop)?'':'none';
       tc.setAttribute('content',(open||top)?c[0]:'#ffffff');
       var rootC=(open||atTop)?c[0]:'';
