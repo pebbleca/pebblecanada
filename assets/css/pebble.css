@@ -689,3 +689,7 @@
     }
     /* product tile labels: regular site font, not the mono one */
     .tile .tag{font:600 13.5px/1 var(--font);letter-spacing:0;text-transform:none;padding:8px 13px}
+    .storyband{grid-template-columns:240px 1fr}
+    .storyband img{aspect-ratio:1/1}
+    .storyband p{margin-bottom:22px}
+    @media (max-width:900px){.storyband{grid-template-columns:1fr}.storyband img{max-width:200px}}
