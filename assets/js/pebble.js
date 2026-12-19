@@ -86,6 +86,8 @@
       edgeT.style.backgroundColor=c[0]; edgeB.style.backgroundColor=c[1];
       edgeT.style.display=(open||top)?'':'none'; edgeB.style.display=(open||atTop)?'':'none';
       tc.setAttribute('content',(open||top)?c[0]:'#ffffff');
+      var rootC=(open||atTop)?c[0]:'';
+      document.body.style.backgroundColor=rootC; document.documentElement.style.backgroundColor=rootC;
     };
     addEventListener('scroll',paintEdges,{passive:true});
     new MutationObserver(paintEdges).observe(document.body,{attributes:true,attributeFilter:['class']});
