@@ -516,5 +516,4 @@
       .sl-foot-in{gap:16px}
     }
 
-    /* slider arrows: the original line style, with a chevron in the same mono font */
-    .sl-nav{font:600 15px/1 var(--mono);letter-spacing:0}
+    .sl-copy p{text-wrap:pretty}
