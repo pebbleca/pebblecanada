@@ -517,3 +517,10 @@
     }
 
     .sl-copy p{text-wrap:pretty}
+
+    /* product pages: just the phone, no coloured box behind it */
+    .phero .media{background:none!important;min-height:0;padding:0;overflow:visible;border-radius:0}
+    .phero .media::before,.phero .media .note{display:none}
+    .phero .media .device{width:330px;max-width:82%}
+    .device.flat{filter:none}
+    @media (max-width:900px){.phero .media .device{width:280px}}
