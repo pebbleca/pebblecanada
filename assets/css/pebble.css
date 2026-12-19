@@ -476,10 +476,10 @@
     @media (max-width:900px){.cgrid{grid-template-columns:1fr}.frow{grid-template-columns:1fr}}
 
     /* phone mockups */
-    .device{width:250px;max-width:70%;border-radius:38px;border:9px solid #0b0b0b;background:#0b0b0b;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.35),inset 0 0 0 1px rgba(255,255,255,.08);position:relative;flex:none;line-height:0}
-    .device img{width:100%;height:auto;display:block;border-radius:28px}
+    .device{width:250px;max-width:70%;position:relative;flex:none;line-height:0;filter:drop-shadow(0 28px 36px rgba(0,0,0,.38))}
+    .device img{width:100%;height:auto;display:block}
     .media .device{width:270px}
-    .sl-vis .device{width:250px}
+    .sl-vis .device{width:254px}
     @media (max-width:900px){
       .sl-vis{display:none}
     }
