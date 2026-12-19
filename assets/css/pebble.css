@@ -516,10 +516,5 @@
       .sl-foot-in{gap:16px}
     }
 
-    /* chevron arrows for the slider */
-    .sl-nav{width:46px;height:46px;padding:0;border-radius:50%;justify-content:center;gap:0;transform:translateY(-50%);border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.08);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);opacity:.9;transition:opacity .2s,background .3s,transform .4s var(--spring)}
-    .sl-nav:hover{gap:0;opacity:1;background:rgba(255,255,255,.2)}
-    .sl-nav svg{width:20px;height:20px}
-    .sl-prev{left:22px}.sl-next{right:22px}
-    .sl-prev:hover{transform:translateY(-50%) translateX(-3px)}.sl-next:hover{transform:translateY(-50%) translateX(3px)}
-    .sl-prev::before,.sl-next::after{display:none}
+    /* slider arrows: the original line style, with a chevron in the same mono font */
+    .sl-nav{font:600 15px/1 var(--mono);letter-spacing:0}
