@@ -617,8 +617,8 @@
     .fprod a{display:flex;align-items:center;gap:11px;padding:15px 2px;border-bottom:1px solid var(--line);color:var(--ink)}
     .fprod a i{display:block;width:9px;height:9px;border-radius:50%;flex:none}
     .fprod a b{font-size:16px;font-weight:650}
-    .fprod a span{margin-left:auto;color:var(--t3);font-size:13.5px;transition:color .2s}
-    .fprod a:hover span{color:var(--ink)}
+    .fprod a > span{margin-left:auto;color:var(--t3);font-size:13.5px;transition:color .2s}
+    .fprod a:hover > span{color:var(--ink)}
     .fprod a::after{content:"";width:7px;height:7px;border-top:2px solid #b5b7bd;border-right:2px solid #b5b7bd;transform:rotate(45deg);flex:none;margin-right:3px;transition:transform .3s var(--spring)}
     .fprod a:hover::after{transform:translateX(3px) rotate(45deg)}
     .flinks{grid-column:1/-1;grid-row:2;display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center}
@@ -632,7 +632,7 @@
       .fprod{display:block;border-top:1px solid var(--line)}
       .fprod a:nth-child(-n+3){border-top:0}
       .fprod a{padding:14px 0}
-      .fprod a span{font-size:13px}
+      .fprod a > span{font-size:13px}
       .flinks{margin-top:16px}
       .flegal{margin-top:6px;justify-self:auto}
       .fbot{margin-top:18px;padding-top:14px;font-size:12px}
@@ -642,3 +642,9 @@
     @media (max-width:600px){
       .cta-band .pill,.cta-band .ghost{width:100%;max-width:280px;justify-content:center}
     }
+
+    .lang.seg button{outline:none}
+    .lang.seg button:focus-visible{box-shadow:0 0 0 2px rgba(130,40,207,.55);border-radius:999px}
+    html:not([data-lang="fr"]) span.fr{display:none!important}
+    html[data-lang="fr"] span.en{display:none!important}
+    .sl-bar span span{display:inline}
