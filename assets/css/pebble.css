@@ -524,3 +524,6 @@
     .phero .media .device{width:330px;max-width:82%}
     .device.flat{filter:none}
     @media (max-width:900px){.phero .media .device{width:280px}}
+    /* anchor jumps land below the sticky menu */
+    #about{scroll-margin-top:112px}
+    #contact,#video,#pillars{scroll-margin-top:92px}
