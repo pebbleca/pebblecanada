@@ -699,3 +699,11 @@
       .nav-in{position:relative}
       .nav .links{position:absolute;left:50%;transform:translateX(-50%)}
     }
+    /* Protect / unSocial: new brand palette, deep orange rising to unSocial yellow */
+    :root{--g-protect:linear-gradient(30deg,#8f2d08 0%,#cf4a14 34%,#f2801c 66%,#ffcb0f 100%)}
+    .t-protect{background:var(--g-protect)}
+    .t-protect .arr{background:#ffcb0f}
+    .t-protect .arr svg{color:#0b0b0b}
+    @media (max-width:900px){
+      .slide.t-protect::after{background:linear-gradient(180deg,#f08a1f 0%,#f08a1f 1%,rgba(240,138,31,0) 34%,rgba(143,45,8,0) 58%,#8f2d08 86%,#8f2d08 100%)}
+    }

@@ -77,7 +77,7 @@
       clearTimeout(timer); if(!paused && !reduce) timer=setTimeout(function(){show(cur+1);},DUR);
     };
     /* phone browser bars: carry the slide colour to the very top and bottom edge */
-    var EDGE={'t-connect':['#026b9d','#a4997f'],'t-canada':['#b93a26','#a30850'],'t-protect':['#5c1d07','#150805'],'t-predict':['#362778','#0e0b20']};
+    var EDGE={'t-connect':['#026b9d','#a4997f'],'t-canada':['#b93a26','#a30850'],'t-protect':['#f08a1f','#8f2d08'],'t-predict':['#362778','#0e0b20']};
     var edgeT=document.createElement('div'), edgeB=document.createElement('div'), tc=document.querySelector('meta[name="theme-color"]');
     edgeT.className='edge edge-t'; edgeB.className='edge edge-b'; edgeT.setAttribute('aria-hidden','true'); edgeB.setAttribute('aria-hidden','true');
     document.body.appendChild(edgeT); document.body.appendChild(edgeB);
