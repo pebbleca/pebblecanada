@@ -707,3 +707,10 @@
     @media (max-width:900px){
       .slide.t-protect::after{background:linear-gradient(180deg,#f08a1f 0%,#f08a1f 1%,rgba(240,138,31,0) 34%,rgba(143,45,8,0) 58%,#8f2d08 86%,#8f2d08 100%)}
     }
+
+    /* split feature: copy beside a phone */
+    .fsplit{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+    .fsplit-copy .lead{margin-bottom:16px}
+    .fsplit-media{display:flex;justify-content:center}
+    .fsplit-media .device{width:300px}
+    @media (max-width:900px){.fsplit{grid-template-columns:1fr;gap:36px}.fsplit-media .device{width:250px}}
