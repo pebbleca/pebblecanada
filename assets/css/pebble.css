@@ -716,3 +716,5 @@
     @media (max-width:900px){.fsplit{grid-template-columns:1fr;gap:36px}.fsplit-media .device{width:250px}}
     /* aKlick slide: the longer headline still fits on two lines on desktop */
     @media (min-width:901px){.slide.t-connect .sl-copy h2 .en{font-size:.86em}}
+    /* home slider: no Prev / Next labels (the progress bars and swipe still move between slides) */
+    .sl-nav{display:none!important}
