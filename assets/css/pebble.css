@@ -741,7 +741,7 @@
     /* Phones, version "phone on top": the app sits above the headline and fades into the slide.
        To go back to the phone-below layout, remove "m-phones-top" from the slider in index.html. */
     @media (max-width:900px){
-      .slider.m-phones-top .sl-in{padding-top:64px;padding-bottom:104px}
+      .slider.m-phones-top .sl-in{padding-top:64px;padding-bottom:86px}
       .slider.m-phones-top .sl-vis{order:-1;padding-top:6px;
         -webkit-mask-image:linear-gradient(180deg,#000 50%,transparent 100%);mask-image:linear-gradient(180deg,#000 50%,transparent 100%)}
       .slider.m-phones-top .sl-copy{flex:none;margin-top:-6px}
