@@ -731,3 +731,10 @@
     }
     /* aKlick slide on phones: keep the headline to two lines on narrow screens */
     @media (max-width:400px){.slide.t-connect .sl-copy h2 .en{font-size:min(1em,9.6vw)}}
+    /* phones: the app slides up into place instead of in from the right */
+    @media (max-width:900px){.slider.m-phones .sl-vis{transform:translateY(90px)}}
+    /* phone menu in the Made by Canadians style: large left-aligned sentence-case links, current page in purple */
+    .sheet{justify-content:flex-start;align-items:stretch;padding-left:26px;padding-right:26px}
+    .sheet a{text-align:left;text-transform:none;font-weight:500;font-size:44px;letter-spacing:-1.4px;line-height:1.14;padding:1px 0}
+    .sheet a:first-of-type{margin-top:104px}
+    .sheet a.cur,.sheet a:hover,.sheet a:active{color:#b27cff}

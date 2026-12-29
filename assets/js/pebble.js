@@ -149,6 +149,8 @@
   addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false);});
   if(sc) sc.addEventListener('click',function(){setMenu(false);});
   $$('#sheet a').forEach(function(a){a.addEventListener('click',function(){setMenu(false);});});
+  var here=location.pathname.replace(/index\.html$/,'')||'/';
+  $$('#sheet a').forEach(function(a){if(a.getAttribute('href')===here) a.classList.add('cur');});
 
   /* French via Google Translate: switch in place, fade while the text changes */
   var root=document.documentElement;
