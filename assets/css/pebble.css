@@ -738,3 +738,12 @@
     .sheet a{text-align:left;text-transform:none;font-weight:500;font-size:44px;letter-spacing:-1.4px;line-height:1.14;padding:1px 0}
     .sheet a:first-of-type{margin-top:104px}
     .sheet a.cur,.sheet a:hover,.sheet a:active{color:#b27cff}
+    /* Phones, version "phone on top": the app sits above the headline and fades into the slide.
+       To go back to the phone-below layout, remove "m-phones-top" from the slider in index.html. */
+    @media (max-width:900px){
+      .slider.m-phones-top .sl-in{padding-top:64px;padding-bottom:104px}
+      .slider.m-phones-top .sl-vis{order:-1;padding-top:6px;
+        -webkit-mask-image:linear-gradient(180deg,#000 50%,transparent 100%);mask-image:linear-gradient(180deg,#000 50%,transparent 100%)}
+      .slider.m-phones-top .sl-copy{flex:none;margin-top:-6px}
+      .slider.m-phones-top .slide.t-connect .sl-copy{text-shadow:0 1px 14px rgba(0,40,60,.28)}
+    }
