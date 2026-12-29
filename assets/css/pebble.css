@@ -718,3 +718,14 @@
     @media (min-width:901px){.slide.t-connect .sl-copy h2 .en{font-size:.86em}}
     /* home slider: no Prev / Next labels (the progress bars and swipe still move between slides) */
     .sl-nav{display:none!important}
+    /* Option A (phones): the app rises from the bottom of each slide.
+       To undo, remove the "m-phones" class from the slider in index.html. */
+    .sl-vis .m-only{display:none}
+    @media (max-width:900px){
+      .slider.m-phones .sl-in{height:100vh;height:100dvh;display:flex;flex-direction:column;justify-content:flex-start;gap:0;padding-top:calc(64px + 40px);padding-bottom:84px}
+      .slider.m-phones .sl-vis{display:flex!important;flex:1 1 auto;min-height:0;overflow:hidden;justify-content:flex-start;padding-top:30px;
+        -webkit-mask-image:linear-gradient(180deg,#000 62%,transparent 100%);mask-image:linear-gradient(180deg,#000 62%,transparent 100%)}
+      .slider.m-phones .sl-vis .device{width:min(62vw,260px)}
+      .slider.m-phones .sl-vis .phones{display:none}
+      .slider.m-phones .sl-vis .m-only{display:block}
+    }
