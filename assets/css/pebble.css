@@ -722,10 +722,12 @@
        To undo, remove the "m-phones" class from the slider in index.html. */
     .sl-vis .m-only{display:none}
     @media (max-width:900px){
-      .slider.m-phones .sl-in{height:100vh;height:100dvh;display:flex;flex-direction:column;justify-content:flex-start;gap:0;padding-top:calc(64px + 40px);padding-bottom:84px}
-      .slider.m-phones .sl-vis{display:flex!important;flex:1 1 auto;min-height:0;overflow:hidden;justify-content:flex-start;padding-top:30px;
-        -webkit-mask-image:linear-gradient(180deg,#000 62%,transparent 100%);mask-image:linear-gradient(180deg,#000 62%,transparent 100%)}
-      .slider.m-phones .sl-vis .device{width:min(62vw,260px)}
+      .slider.m-phones .sl-in{height:100vh;height:100dvh;display:flex;flex-direction:column;justify-content:flex-start;gap:0;padding-top:calc(64px + 22px);padding-bottom:84px}
+      .slider.m-phones .sl-vis{display:flex!important;flex:1 1 auto;min-height:0;overflow:hidden;justify-content:flex-start;padding-top:18px;
+        -webkit-mask-image:linear-gradient(180deg,#000 58%,transparent 100%);mask-image:linear-gradient(180deg,#000 58%,transparent 100%)}
+      .slider.m-phones .sl-vis .device{width:min(80vw,340px);max-width:none;filter:none}
       .slider.m-phones .sl-vis .phones{display:none}
       .slider.m-phones .sl-vis .m-only{display:block}
     }
+    /* aKlick slide on phones: keep the headline to two lines on narrow screens */
+    @media (max-width:400px){.slide.t-connect .sl-copy h2 .en{font-size:min(1em,9.6vw)}}
